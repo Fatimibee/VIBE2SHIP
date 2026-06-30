@@ -1,0 +1,8 @@
+{
+  "name": "Civic Issue Reporting System",
+  "description": "AI-Powered Infrastructure Complaint Automation Platform with Human-in-the-Loop review and automatic department dispatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
